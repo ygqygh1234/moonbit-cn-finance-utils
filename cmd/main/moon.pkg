@@ -1,0 +1,5 @@
+import {
+  "ygqygh1234/moonbit-cn-finance-utils" @lib,
+}
+
+pkgtype(kind: "executable")
